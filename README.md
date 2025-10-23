@@ -74,6 +74,6 @@ All the source code that has been taken from the `EPyMARL` repository was licens
     title = {Sequential Multi-Agent Dynamic Algorithm Configuration},
     booktitle = {Advances in Neural Information Processing Systems 38 (NeurIPS'25)},
     year = {2025},
-    address={San Diego, California}
+    address={San Diego, CA}
 }
 ```
